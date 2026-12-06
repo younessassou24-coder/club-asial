@@ -8,120 +8,80 @@
 </head>
 <body>
 
-<header><b>ASIAL <span>🏃</span></b><a href="#rejoindre">Rejoindre</a></header>
+<header><b>ASIAL <span>🏃</span></b>
+<nav class="nav-links">
+<button onclick="showPage('home')" id="link-home" class="active">🏠 الرئيسية</button>
+<button onclick="showPage('actualites')" id="link-actualites">📰 أخبار</button>
+<button onclick="showPage('photos')" id="link-photos">📸 صورنا</button>
+<button onclick="showPage('joueurs')" id="link-joueurs">🏃 لاعبينا</button>
+<button onclick="showPage('home')" class="btn-nav">Rejoindre</button>
+</nav></header>
 
-<div class="hero">
-  <p class="yellow">🏆 ASSOCIATION SPORTIVE ITTIFAK AHL LGHLAM</p>
-  <h1>CLUB ASIAL<br><span>RUNNING ONLY</span></h1>
-  <p>100% الجري - Course à pied - Casablanca, Anassi<br>📍 Près de la station Nassim</p>
-  <br>
-  <a class="btn" href="#rejoindre">🏃 بغيت نجري معاكم</a>
-  <p style="margin-top:18px;font-size:14px">أكثر من عائلة واحدة - <span class="red">معا نحو تحقيق أهدافكم!</span></p>
+<!-- PAGE HOME -->
+<div id="page-home" class="page active">
+<div class="hero"><p class="yellow">🏆 ASSOCIATION SPORTIVE ITTIFAK AHL LGHLAM</p><h1>CLUB ASIAL<br><span>RUNNING ONLY</span></h1><p>100% الجري - Course à pied - Casablanca, Anassi<br>📍 Près de la station Nassim</p><br><button class="btn" onclick="goForm()">🏃 بغيت نجري معاكم</button><p style="margin-top:18px;font-size:14px">أكثر من عائلة واحدة - <span class="red">معا نحو تحقيق أهدافكم!</span></p><div style="margin-top:20px"><span class="btn-small" onclick="showPage('actualites')">📰 آخر الأخبار</span><span class="btn-small" onclick="showPage('photos')">📸 صورنا العادية</span><span class="btn-small" onclick="showPage('joueurs')">🏃 لاعبو النادي</span></div></div>
+<div class="section"><h2>🏃‍♂️ حنا متخصصين غير في <span>الجري!</span></h2><p>في ASIAL كنديرو غير الجري. من أول خطوة حتى الماراطون، كنكوّنو عدائين ديال الصح.</p><div class="cards"><div class="card c-yellow"><div>👧🧒</div><h3>جري الأطفال</h3><p>من 6 ل 12 عام<br>تعلم الجري الصحيح و اللعب</p><p class="tag-yellow">🟡 بداية الأبطال</p></div><div class="card c-red"><div>🏃‍♂️</div><h3>جري الشباب</h3><p>من 13 ل 18 عام<br>Cross-Country و سباقات</p><p class="tag-red">🔴 سباقات و تحديات</p></div><div class="card c-blue"><div>🔥</div><h3>جري الكبار</h3><p>+18 عام<br>10km - Semi-Marathon - Marathon</p><p class="tag-blue">🔵 تحدي المسافات</p></div></div></div>
+<div class="section"><h2>🕐 وقت <span>التدريب ديال الجري</span></h2><p>كنتدربو <b style="color:#FFD500">كل نهار!</b></p><div class="cards"><div class="card c-yellow"><div>📅</div><h3>كل نهار</h3><p>الاثنين - الأحد<br><b style="color:white">7/7 أيام الأسبوع!</b></p><p class="tag-yellow">🟡 كل يوم</p></div><div class="card c-red"><div>🕐</div><h3>جميع الأوقات</h3><p><b style="color:#FFD500;font-size:22px">16:00 - 17:00 - 18:00</b><br>مساءً - العشية</p><p class="tag-red">🔴 3 حصص في النهار</p></div><div class="card c-blue"><div>👨‍👩‍👧‍👦</div><h3>جميع الفئات</h3><p>أطفال - شباب - كبار<br><b style="color:white">عائلة واحدة!</b></p><p class="tag-blue">🔵 كلشي مرحبا بيه</p></div></div></div>
+<div class="section"><div class="info"><h2>📍 فين كنجريو؟</h2><p><b>Casablanca, Anassi, près de la station Nassim</b></p><p style="margin-top:10px">📸 Instagram: <b>@club_asial</b></p><p>🏃 Coach: Kamal Saad - مدرب الجري</p></div></div>
+<div class="section" id="rejoindre"><h2>📝 بغيتي تجري معانا؟ <span>التحق بينا!</span></h2><div class="form"><p>عمر هاد الفورم و غادي نعيطو ليك باش تبدا تجري!</p><input id="nom" type="text" placeholder="الاسم الكامل - Nom Complet"><input id="tel" type="tel" placeholder="رقم الهاتف - Téléphone"><select id="age"><option>شحال في عمرك؟</option><option>أطفال - 6 ل 12 - جري الأطفال</option><option>شباب - 13 ل 18 - Cross-Country</option><option>كبار - +18 - 10km / Marathon</option></select><select id="type"><option>شنو كتبغي تجري؟</option><option>جري خفيف - Jogging</option><option>Cross-Country</option><option>سباقات - 10km / Marathon</option></select><button onclick="envoyer()">بغيت نجري مع ASIAL 🔥</button><p id="msg" style="text-align:center;margin-top:10px;font-weight:bold"></p></div></div>
 </div>
 
-<div class="section">
-  <h2>🏃‍♂️ حنا متخصصين غير في <span>الجري!</span></h2>
-  <p>في ASIAL كنديرو غير الجري. من أول خطوة حتى الماراطون، كنكوّنو عدائين ديال الصح.</p>
-  <div class="cards">
-    <div class="card c-yellow"><div>👧🧒</div><h3>جري الأطفال</h3><p>من 6 ل 12 عام<br>تعلم الجري الصحيح و اللعب</p><p class="tag-yellow">🟡 بداية الأبطال</p></div>
-    <div class="card c-red"><div>🏃‍♂️</div><h3>جري الشباب</h3><p>من 13 ل 18 عام<br>Cross-Country و سباقات</p><p class="tag-red">🔴 سباقات و تحديات</p></div>
-    <div class="card c-blue"><div>🔥</div><h3>جري الكبار</h3><p>+18 عام<br>10km - Semi-Marathon - Marathon</p><p class="tag-blue">🔵 تحدي المسافات</p></div>
-  </div>
+<!-- PAGE ACTUALITES -->
+<div id="page-actualites" class="page">
+<div class="section" style="margin-top:70px">
+<h2>📰 آخر <span>الأخبار</span></h2>
+<p>أخبار التدريبات و السباقات ديال ASIAL - Anassi</p>
+<h2 style="margin-top:20px">🏁 السباقات <span>القادمة</span></h2>
+<p style="color:#FFD500;font-weight:bold">👆 كليكي على السباق باش تشوف التفاصيل!</p>
+<div class="players-list">
+<div class="player-row" onclick="showHakim()" style="border-left:5px solid #FFD500">
+<span style="font-size:30px">🇧🇷</span>
+<div class="p-info"><b>عبد الحكيم بوهو - البطولة المدرسية العالمية</b><small>📅 غدا الاثنين - البرازيل - 1500m - كليكي هنا 👆</small></div>
+<span class="p-dist" style="color:#FFD500">غدا! 👆</span>
+</div>
+<div class="player-row"><span style="font-size:30px">🇲🇦</span><div class="p-info"><b>سباق Cross-Country - Anassi</b><small>📅 الأحد الجاي - كازابلانكا - جميع الفئات</small></div><span class="p-dist">قريبا</span></div>
+<div class="player-row"><span style="font-size:30px">🏃</span><div class="p-info"><b>سباق 10km - Casablanca</b><small>📅 الشهر الجاي - كبار - 10km</small></div><span class="p-dist">قريبا</span></div>
+</div>
+<div id="hakim-detail" style="display:none;background:linear-gradient(135deg,#FFD500,#FF8A00);border-radius:22px;padding:20px;margin-top:20px;text-align:center;border:3px solid #fff">
+<p style="color:#000;font-size:22px;font-weight:900">🔥 خبر عاجل - بطلنا ف البرازيل! 🇧🇷</p>
+<img src="https://i.imgur.com/U9APiNL.png" style="width:100%;max-width:350px;height:260px;object-fit:cover;border-radius:18px;border:3px solid #000;margin:14px 0">
+<p style="color:#000;font-size:19px;font-weight:900">🏃‍♂️ عبد الحكيم بوهو</p>
+<p style="color:#000;font-size:14px;font-weight:bold">ABDELHAKIM BOUHOU</p>
+<p style="color:#111;font-size:16px;margin-top:8px">عندو سباق ف <b>البطولة المدرسية العالمية</b></p>
+<p style="color:#111;font-size:18px;font-weight:bold;margin-top:8px">📅 غدا - الاثنين - ف البرازيل 🇧🇷</p>
+<p style="color:#111;margin-top:8px">كلنا معاك يا بطل! دعيو معاه - ASIAL FAMILY كاملة معاك! 💛🔥</p>
+<p style="color:#000;font-weight:900;margin-top:8px">🇲🇦 المغرب كامل معاك - بالتوفيق!</p>
+<button onclick="hideHakim()" style="margin-top:12px;background:#000;color:#FFD500;border:none;padding:10px 20px;border-radius:20px;font-weight:bold;cursor:pointer">❌ سكر الخبر</button>
+</div>
+<div class="cards"><div class="card c-yellow"><div>🏆</div><h3>نتائج السباق الأخير</h3><p>أبطال ASIAL دارو نتائج مزيانة ف Cross-Country.<br>برافو للعائلة كاملة! 🔥</p><p class="tag-yellow">🟡 جديد</p></div><div class="card c-red"><div>📅</div><h3>التدريبات كل نهار</h3><p>16:00 - 17:00 - 18:00<br>كل نهار - Anassi - Nassim</p><p class="tag-red">🔴 كل يوم</p></div><div class="card c-blue"><div>📸</div><h3>تصاور جداد</h3><p>شوف تصاور التدريبات العادية ديالنا فصفحة صورنا.</p><p class="tag-blue">🔵 شوف الصور</p></div></div>
+<span onclick="showPage('home')" style="display:inline-block;margin-top:20px;color:#FFD500;font-weight:bold;cursor:pointer">⬅ رجع للرئيسية</span>
+</div>
 </div>
 
-<div class="section">
-  <h2>📅 شنو كنديرو في <span>الحصص ديال الجري؟</span></h2>
-  <div class="cards">
-    <div class="card"><div>🌅</div><h3>جري الصباح</h3><p>تحمل و لياقة<br>Endurance</p></div>
-    <div class="card"><div>⚡</div><h3>جري السرعة</h3><p>Vitesse و Sprint<br>تقوية الرجلين</p></div>
-    <div class="card"><div>🏔️</div><h3>Cross-Country</h3><p>جري في الطبيعة<br>سباقات الغابة</p></div>
-  </div>
-</div>
+<!-- PAGE PHOTOS -->
+<div id="page-photos" class="page"><div class="section" style="margin-top:70px"><h2>📸 <span>صورنا</span> العادية</h2><p>تصاور التدريبات العاديين ديال الكلوب - عائلة واحدة!</p><div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px"><div style="background:#1A1A1A;border-radius:20px;padding:10px;text-align:center"><img src="https://i.imgur.com/IiOd3aN.jpeg" style="width:100%;height:230px;object-fit:cover;border-radius:16px;border:3px solid #FFD500"><p style="margin-top:10px;color:#FFD500;font-weight:bold">🏃‍♂️ بدر نجمي</p><p style="color:white">BADR NAJMI</p></div><div style="background:#1A1A1A;border-radius:20px;padding:10px;text-align:center"><img src="https://i.imgur.com/MpZTLSq.jpeg" style="width:100%;height:230px;object-fit:cover;border-radius:16px;border:3px solid #FF4757"><p style="margin-top:10px;color:#FF4757;font-weight:bold">🏃‍♀️ آية مساعيد</p><p style="color:white">AYA MOUSAID</p></div><div style="background:#1A1A1A;border-radius:20px;padding:10px;text-align:center"><img src="https://i.imgur.com/ut9cnKA.jpeg" style="width:100%;height:230px;object-fit:cover;border-radius:16px;border:3px solid #00C853"><p style="margin-top:10px;color:#00C853;font-weight:bold">🏃‍♂️ يونس عصو 🦁</p><p style="color:white">YOUNESS ASSOU</p></div><div style="background:#1A1A1A;border-radius:20px;padding:10px;text-align:center"><img src="https://i.imgur.com/U9APiNL.png" style="width:100%;height:230px;object-fit:cover;border-radius:16px;border:3px solid #FF8A00"><p style="margin-top:10px;color:#FF8A00;font-weight:bold">🏃‍♂️ عبد الحكيم بوهو</p><p style="color:white">ABDELHAKIM BOUHOU</p></div></div><span onclick="showPage('home')" style="display:inline-block;margin-top:20px;color:#FFD500;font-weight:bold;cursor:pointer">⬅ رجع للرئيسية</span></div></div>
 
-<div class="section">
-  <h2>🕐 وقت <span>التدريب ديال الجري</span></h2>
-  <p>كنتدربو <b style="color:#FFD500">كل نهار!</b> و جميع الفئات كيجيو في جميع الأوقات!</p>
-  
-  <div class="cards">
-    <div class="card c-yellow"><div>📅</div><h3>كل نهار</h3><p>الاثنين - الثلاثاء - الأربعاء<br>الخميس - الجمعة - السبت - الأحد<br><b style="color:white">7/7 أيام الأسبوع!</b></p><p class="tag-yellow">🟡 كل يوم</p></div>
-    <div class="card c-red"><div>🕐</div><h3>جميع الأوقات</h3><p><b style="color:#FFD500;font-size:22px">16:00 - 17:00 - 18:00</b><br>مساءً - العشية<br>جي في الوقت اللي يناسبك!</p><p class="tag-red">🔴 3 حصص في النهار</p></div>
-    <div class="card c-blue"><div>👨‍👩‍👧‍👦</div><h3>جميع الفئات</h3><p>أطفال - شباب - كبار<br>كلشي كيجري مع بعضو<br><b style="color:white">عائلة واحدة!</b></p><p class="tag-blue">🔵 كلشي مرحبا بيه</p></div>
-  </div>
-
-  <div style="background:linear-gradient(135deg,#FFD500,#FF8A00);border-radius:20px;padding:22px;margin-top:20px;text-align:center">
-    <p style="color:#000;font-size:20px;font-weight:bold">🏃 كل نهار - 16:00 / 17:00 / 18:00 - Anassi - Nassim</p>
-    <p style="color:#111;margin-top:8px">جي في أي وقت بغيتي - غادي تلقانا كنجريو! 🔥</p>
-    <p style="color:#111;margin-top:8px">جيب معاك: سبرديلة 🏃 + قرعة الماء 💧 + طاقية 🧢</p>
-  </div>
-</div>
-
-<div class="section">
-  <div class="info">
-    <h2>📍 فين كنجريو؟</h2>
-    <p><b>Casablanca, Anassi, près de la station Nassim</b></p>
-    <p style="margin-top:10px">📸 Instagram: <b>@club_asial</b> - 193 followers</p>
-    <p>🏃 Coach: Kamal Saad - مدرب الجري</p>
-  </div>
-</div>
-
-<div class="section">
-  <h2>📸 <span>أبطالنا</span> في التدريب</h2>
-  <p>هادو هما العدائين ديال ASIAL - عائلة واحدة كتجري مع بعضها!</p>
-  
-  <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:20px">
-    <div style="background:#1A1A1A;border-radius:20px;padding:10px;text-align:center">
-      <img src="https://i.imgur.com/IiOd3aN.jpeg" style="width:100%;height:230px;object-fit:cover;border-radius:16px;border:3px solid #FFD500" alt="Badr Najmi">
-      <p style="margin-top:10px;color:#FFD500;font-weight:bold;font-size:17px">🏃‍♂️ بدر نجمي</p>
-      <p style="color:white;font-size:13px">BADR NAJMI</p>
-      <p style="color:#aaa;font-size:12px">Cross-Country 🔥</p>
-    </div>
-    <div style="background:#1A1A1A;border-radius:20px;padding:10px;text-align:center">
-      <img src="https://i.imgur.com/MpZTLSq.jpeg" style="width:100%;height:230px;object-fit:cover;border-radius:16px;border:3px solid #FF4757" alt="Aya Mousaid">
-      <p style="margin-top:10px;color:#FF4757;font-weight:bold;font-size:17px">🏃‍♀️ آية مساعيد</p>
-      <p style="color:white;font-size:13px">AYA MOUSAID</p>
-      <p style="color:#aaa;font-size:12px">Cross-Country 💪</p>
-    </div>
-    <div style="background:#1A1A1A;border-radius:20px;padding:10px;text-align:center">
-      <img src="https://i.imgur.com/ut9cnKA.jpeg" style="width:100%;height:230px;object-fit:cover;border-radius:16px;border:3px solid #00C853" alt="Youness Assad">
-      <p style="margin-top:10px;color:#00C853;font-weight:bold;font-size:17px">🏃‍♂️ يونس عصو 🦁</p>
-      <p style="color:white;font-size:13px">YOUNESS ASSOU</p>
-      <p style="color:#aaa;font-size:12px">Cross-Country 🔥</p>
-    </div>
-    <div style="background:#1A1A1A;border-radius:20px;padding:10px;text-align:center">
-      <img src="https://i.imgur.com/U9APiNL.png" style="width:100%;height:230px;object-fit:cover;border-radius:16px;border:3px solid #FF8A00" alt="Abdelhakim Bouhou">
-      <p style="margin-top:10px;color:#FF8A00;font-weight:bold;font-size:17px">🏃‍♂️ عبد الحكيم بوهو</p>
-      <p style="color:white;font-size:13px">ABDELHAKIM BOUHOU</p>
-      <p style="color:#aaa;font-size:12px">Piste - Rabat 🔥</p>
-    </div>
-  </div>
-
-  <p style="text-align:center;margin-top:15px;color:#FFD500;font-weight:bold">🏃 ASIAL FAMILY - Casablanca Anassi 🔥</p>
-</div>
-
-<div class="section" id="rejoindre">
-  <h2>📝 بغيتي تجري معانا؟ <span>التحق بينا!</span></h2>
-  <div class="form">
-    <p>عمر هاد الفورم و غادي نعيطو ليك باش تبدا تجري!</p>
-    <input id="nom" type="text" placeholder="الاسم الكامل - Nom Complet">
-    <input id="tel" type="tel" placeholder="رقم الهاتف - Téléphone">
-    <select id="age"><option>شحال في عمرك؟</option><option>أطفال - 6 ل 12 - جري الأطفال</option><option>شباب - 13 ل 18 - Cross-Country</option><option>كبار - +18 - 10km / Marathon</option></select>
-    <select id="type"><option>شنو كتبغي تجري؟</option><option>جري خفيف - Jogging</option><option>Cross-Country</option><option>سباقات - 10km / Marathon</option></select>
-    <button onclick="envoyer()">بغيت نجري مع ASIAL 🔥</button>
-    <p id="msg" style="text-align:center;margin-top:10px;font-weight:bold"></p>
-  </div>
-</div>
-
+<!-- PAGE JOUEURS -->
+<div id="page-joueurs" class="page"><div class="section" style="margin-top:70px"><h2>🏃 لاعبو <span>النادي - ASIAL</span> 🇲🇦</h2><p>كاع اللعابة ديال كلوب آسيال - 15 بطل - مع علم المغرب!</p><div class="players-list">
+<div class="player-row"><span class="rank">1</span><div class="p-info"><b>Badar Najmi - بدر نجمي</b><small>1500m • 1er Junior • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">1500m</span></div>
+<div class="player-row"><span class="rank">2</span><div class="p-info"><b>Hassan Ijri - حسن اجري</b><small>1500m • 1er Cadet • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">1500m</span></div>
+<div class="player-row"><span class="rank">3</span><div class="p-info"><b>Aya Mousaid - آية مساعيد</b><small>2000m SC • 2ème Cadets • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">2000m SC</span></div>
+<div class="player-row"><span class="rank">4</span><div class="p-info"><b>Abd Alhakim Bouhou - عبد الحكيم بوهو</b><small>1500m • 2ème Junior • ASIAL - 🇧🇷 البرازيل</small></div><span class="flag">🇲🇦</span><span class="p-dist">1500m</span></div>
+<div class="player-row"><span class="rank">5</span><div class="p-info"><b>Youness Assou - يونس عصو 🦁</b><small>800m • 1er Cadet • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">800m</span></div>
+<div class="player-row"><span class="rank">6</span><div class="p-info"><b>Ilyasse Mourafik - إلياس مرافق</b><small>1500m • 1er Cadet • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">1500m</span></div>
+<div class="player-row"><span class="rank">7</span><div class="p-info"><b>Badr Bouzahir - بدر بوزاهير</b><small>800m • 1er Cadet • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">800m</span></div>
+<div class="player-row"><span class="rank">8</span><div class="p-info"><b>Mohamed Amine Rakouane - محمد أمين ركوان</b><small>3000m • 2ème Cadet • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">3000m</span></div>
+<div class="player-row"><span class="rank">9</span><div class="p-info"><b>Abd Elkhalek Khawa - عبد الخالق خاوا</b><small>3000m • 2ème Cadet • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">3000m</span></div>
+<div class="player-row"><span class="rank">10</span><div class="p-info"><b>Mohammed Dnaya - محمد دنايا</b><small>3000m • 1er Junior • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">3000m</span></div>
+<div class="player-row"><span class="rank">11</span><div class="p-info"><b>Marwa Dobi - مروة دوبي</b><small>1000m • 2ème Minime • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">1000m</span></div>
+<div class="player-row"><span class="rank">12</span><div class="p-info"><b>Widad Hamdouni - وداد حمدوني</b><small>1500m • 1er Cadets • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">1500m</span></div>
+<div class="player-row"><span class="rank">13</span><div class="p-info"><b>Janat - جنات</b><small>100m • 1er Cadet • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">100m</span></div>
+<div class="player-row"><span class="rank">14</span><div class="p-info"><b>Elamine Kamar - الأمين كمار</b><small>10km • 1er Sénior • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">10km</span></div>
+<div class="player-row"><span class="rank">15</span><div class="p-info"><b>Azeddine Montassir - عز الدين منتصر</b><small>10km • 3ème Sénior • ASIAL</small></div><span class="flag">🇲🇦</span><span class="p-dist">10km</span></div>
+</div><span onclick="showPage('home')" style="display:inline-block;margin-top:20px;color:#FFD500;font-weight:bold;cursor:pointer">⬅ رجع للرئيسية</span></div></div>
 <footer>© 2026 CLUB ASIAL - RUNNING - Casablanca Anassi<br>Fait avec 💛 à Casablanca - <span>ASIAL RUNNING</span></footer>
+<div style="text-align:center; margin: 30px 0; padding-bottom: 30px;"><a href="https://www.instagram.com/club_asial" target="_blank" style="display:inline-flex; align-items:center; gap:10px; background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color:white; padding: 14px 28px; border-radius: 50px; font-size: 18px; font-weight: bold; text-decoration: none;">📸 تابعنا على انستغرام</a><p style="margin-top:10px; color:#555; font-size:14px;">@club_asial</p></div>
 
 <script src="script.js"></script>
-
-<!-- زر انستغرام الكلوب -->
-<div style="text-align:center; margin: 30px 0; padding-bottom: 30px;">
-  <a href="https://www.instagram.com/club_asial" target="_blank" style="display:inline-flex; align-items:center; gap:10px; background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); color:white; padding: 14px 28px; border-radius: 50px; font-size: 18px; font-weight: bold; text-decoration: none; box-shadow: 0 5px 15px rgba(0,0,0,0.3);">
-    📸 تابعنا على انستغرام
-  </a>
-  <p style="margin-top:10px; color:#555; font-size:14px;">@club_asial</p>
-</div>
-
 </body>
 </html>
